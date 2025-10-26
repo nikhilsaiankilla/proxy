@@ -1,0 +1,22 @@
+# .dockerignore
+
+node_modules
+dist
+build
+*.log
+.git
+.gitignore
+Dockerfile
+*.md
+*.tsbuildinfo
+coverage
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.vscode
+.idea
+*.swp
+*.swo
+*.bak
+*.tmp
